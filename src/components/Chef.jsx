@@ -19,7 +19,7 @@ export default function Chef() {
                         <div className="lg:col-span-5 min-h-[380px]">
                             <img
                                 src={CHEF_IMG}
-                                alt="Chef at the fire in the Atithi kitchen"
+                                alt="Chef at the fire in the Restro kitchen"
                                 className="h-full w-full object-cover"
                                 data-testid="chef-portrait-image"
                             />
@@ -39,7 +39,7 @@ export default function Chef() {
                                     <Quote size={30} className="text-gold shrink-0" />
                                     <p className="font-display italic text-xl sm:text-2xl leading-relaxed text-ivory/90">
                                         In ancient Odia homes, no one asked "Who are you?" before
-                                        serving food — only "Have you eaten?". At Atithi, we translate
+                                        serving food — only "Have you eaten?". At Restro, we translate
                                         that sacred grace into modern culinary architecture.
                                     </p>
                                 </div>

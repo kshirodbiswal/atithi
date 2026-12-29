@@ -35,7 +35,7 @@ export default function Hero() {
                 aria-hidden
                 className="pointer-events-none select-none absolute -right-8 top-1/2 -translate-y-1/2 font-odia text-[38vw] lg:text-[24vw] leading-none text-terra/[0.05] animate-breathe"
             >
-                ଅତିଥି
+                RESTRO
             </span>
 
             <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 w-full grid lg:grid-cols-12 gap-14 lg:gap-8 items-center relative">
@@ -71,8 +71,8 @@ export default function Hero() {
                         transition={{ duration: 0.9, ease: EASE, delay: 0.7 }}
                         className="mt-7 max-w-xl text-base sm:text-lg leading-relaxed text-inkbody"
                     >
-                        Atithi translates the ancient Vedic grace of{" "}
-                        <span className="font-deva text-terra">अतिथि देवो भव</span> — the guest is
+                        Restro translates the ancient Vedic grace of{" "}
+                        <span className="font-deva text-terra">RESTRO</span> — the guest is
                         God — into contemporary Indian gastronomy: coastal Odisha temple
                         traditions, heirloom grains and hand-ground spice, plated like jewels on
                         Carrara marble.
@@ -131,7 +131,7 @@ export default function Hero() {
                             <div className="rounded-t-[999px] rounded-b-[20px] overflow-hidden aspect-[3/4]">
                                 <img
                                     src={HERO_DISH}
-                                    alt="Signature plated dish at Atithi"
+                                    alt="Signature plated dish at Restro"
                                     className="h-full w-full object-cover"
                                     data-testid="hero-dish-image"
                                 />

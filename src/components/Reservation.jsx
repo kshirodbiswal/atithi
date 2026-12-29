@@ -126,7 +126,7 @@ export default function Reservation() {
                 <div id="contact" className="mt-20 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
                     {[
                         { icon: Phone, label: "Call", value: "+91 (0674) 298-5522", href: "tel:+9106742985522", id: "contact-phone-link" },
-                        { icon: Mail, label: "Concierge Email", value: "concierge@atithi-dining.com", href: "mailto:concierge@atithi-dining.com", id: "contact-email-link" },
+                        { icon: Mail, label: "Concierge Email", value: "concierge@restro-dining.com", href: "mailto:concierge@restro-dining.com", id: "contact-email-link" },
                         { icon: MapPin, label: "Sanctuary", value: "Forest Park Road, Bhubaneswar · Bandra West, Mumbai", href: null },
                         { icon: Clock, label: "Hours of Seating", value: "Tue–Sun · Lunch 12:30 PM · Dinner 7:00 PM", href: null },
                     ].map((c) => (

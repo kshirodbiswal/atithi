@@ -20,7 +20,7 @@ export default function Story() {
                         <div className="relative w-[88%] sm:w-[80%] rounded-[28px] overflow-hidden aspect-[4/5] shadow-[0_30px_70px_rgba(30,26,23,0.16)]">
                             <img
                                 src={STORY_IMG}
-                                alt="An elegant Atithi table setting"
+                                alt="An elegant Restro table setting"
                                 className="h-full w-full object-cover"
                                 data-testid="story-main-image"
                             />
@@ -30,14 +30,14 @@ export default function Story() {
                         <div className="rounded-[22px] overflow-hidden border-[6px] border-ivory shadow-[0_24px_50px_rgba(30,26,23,0.2)] aspect-[4/3]">
                             <img
                                 src={DETAIL_IMG}
-                                alt="Lamps glowing in the Atithi dining room"
+                                alt="Lamps glowing in the Restro dining room"
                                 className="h-full w-full object-cover"
                             />
                         </div>
                     </Reveal>
                     <Reveal delay={0.3} className="absolute -top-5 right-4 sm:right-10">
                         <div className="rounded-full bg-olive text-ivory/95 px-5 py-2.5 font-deva text-sm tracking-wider shadow-lg animate-float-y">
-                            अतिथि देवो भव
+                            RESTRO
                         </div>
                     </Reveal>
                 </div>
@@ -53,7 +53,7 @@ export default function Story() {
                     <Reveal delay={0.15}>
                         <p className="mt-7 text-base sm:text-lg leading-relaxed text-inkbody">
                             In Odia homes, a guest was never asked who they were — only whether
-                            they had eaten. Atithi carries that philosophy into a fine-dining
+                            they had eaten. Restro carries that philosophy into a fine-dining
                             sanctuary: the temple feast traditions of coastal Odisha, reimagined
                             with contemporary technique and quiet luxury.
                         </p>

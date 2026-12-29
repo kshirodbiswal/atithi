@@ -31,9 +31,9 @@ export default function Navbar() {
                 >
                     <Logo className="h-8 w-8 sm:h-9 sm:w-9" />
                     <span className="font-display text-2xl sm:text-[26px] font-semibold tracking-wide text-bark">
-                        Atithi
+                        Restro
                     </span>
-                    <span className="hidden md:inline font-odia text-lg text-terra/80 -mt-1">ଅତିଥି</span>
+                    <span className="hidden md:inline font-odia text-lg text-terra/80 -mt-1">RESTRO</span>
                 </button>
 
                 <div className="hidden lg:flex items-center gap-7">

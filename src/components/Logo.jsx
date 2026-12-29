@@ -1,11 +1,11 @@
-const Logo = ({ className = "h-9 w-9", testid = "atithi-brand-logo" }) => (
+const Logo = ({ className = "h-9 w-9", testid = "restro-brand-logo" }) => (
     <svg
         viewBox="0 0 100 100"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         className={className}
         data-testid={testid}
-        aria-label="Atithi logo"
+        aria-label="Restro logo"
     >
         <circle cx="50" cy="50" r="46" stroke="currentColor" strokeWidth="1.5" strokeDasharray="4 3" opacity="0.4" />
         <path

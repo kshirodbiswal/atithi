@@ -24,7 +24,7 @@ class ErrorBoundary extends Component {
             return (
                 <div className="min-h-screen flex items-center justify-center bg-ivory text-bark px-6 text-center">
                     <div>
-                        <p className="font-display text-4xl mb-3">ଅତିଥି</p>
+                        <p className="font-display text-4xl mb-3">RESTRO</p>
                         <p className="text-sm text-inkbody">
                             Something interrupted the experience. Please refresh.
                         </p>

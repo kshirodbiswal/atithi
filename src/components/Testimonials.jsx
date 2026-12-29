@@ -2,7 +2,7 @@ import { Reveal, Eyebrow } from "./Reveal";
 
 const QUOTES = [
     {
-        q: "Atithi strips Indian fine dining of cliché velvet curtains and replaces it with architectural purity, temple poetry and breathless flavour balance.",
+        q: "Restro strips Indian fine dining of cliché velvet curtains and replaces it with architectural purity, temple poetry and breathless flavour balance.",
         s: "Vogue Hospitality Review",
     },
     {
@@ -10,7 +10,7 @@ const QUOTES = [
         s: "The World's 50 Best · Taste Notes",
     },
     {
-        q: "Stepping into Atithi feels like entering an enlightened coastal palace where you are revered as royalty.",
+        q: "Stepping into Restro feels like entering an enlightened coastal palace where you are revered as royalty.",
         s: "Condé Nast Traveller",
     },
 ];

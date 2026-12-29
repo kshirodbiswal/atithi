@@ -1,4 +1,4 @@
-# Atithi — Premium Restaurant Pitch Site
+# Restro — Premium Restaurant Pitch Site
 
 Single-page React app (Vite + Tailwind). No backend required.
 

@@ -1,8 +1,8 @@
 import Marquee from "react-fast-marquee";
 
 const ITEMS = [
-    "ଆତିଥି ଦେବୋ ଭବ",
-    "ATITHI DEVO BHAVA",
+    "RESTRO",
+    "RESTRO",
     "MAHODADHI LOBSTER RASAM",
     "CHILIKA TIGER PRAWN KASUNDI",
     "TEMPLE HEIRLOOM GRAINS",
